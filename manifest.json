@@ -1,0 +1,25 @@
+{
+  "name": "安心陪",
+  "short_name": "安心陪",
+  "description": "面向 0–18 岁家庭的冷静急救、换句话说、科学养育与 AI 成长陪伴工具；默认存本机，登录邮箱后可云端同步与父母互通。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F4EF",
+  "theme_color": "#F6F4EF",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
